@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#1a1c1a",
+                    "secondary-fixed": "#bbf37c",
+                    "primary-fixed": "#ffdf9a",
+                    "primary": "#785a00",
+                    "on-primary": "#ffffff",
+                    "on-surface-variant": "#4f4632",
+                    "on-background": "#1a1c1a",
+                    "background": "#faf9f6",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#2f312f",
+                    "outline": "#827660",
+                    "tertiary-container": "#e0ca71",
+                    "on-tertiary-container": "#645402",
+                    "surface-variant": "#e3e2df",
+                    "on-secondary-fixed": "#0f2000",
+                    "primary-fixed-dim": "#f7be1d",
+                    "on-primary-container": "#6c5100",
+                    "secondary-container": "#b9f079",
+                    "surface-container-high": "#e9e8e5",
+                    "inverse-on-surface": "#f2f1ee",
+                    "tertiary": "#6e5e0d",
+                    "outline-variant": "#d4c5ab",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed-variant": "#2e4f00",
+                    "surface-bright": "#faf9f6",
+                    "surface": "#faf9f6",
+                    "tertiary-fixed-dim": "#dcc66e",
+                    "primary-container": "#fbc223",
+                    "on-primary-fixed-variant": "#5a4300",
+                    "on-error": "#ffffff",
+                    "secondary": "#3e6a00",
+                    "error-container": "#ffdad6",
+                    "surface-container-low": "#f4f3f0",
+                    "tertiary-fixed": "#f9e287",
+                    "on-tertiary-fixed": "#221b00",
+                    "on-primary-fixed": "#251a00",
+                    "surface-container-highest": "#e3e2df",
+                    "on-error-container": "#93000a",
+                    "inverse-primary": "#f7be1d",
+                    "surface-tint": "#785a00",
+                    "on-tertiary-fixed-variant": "#534600",
+                    "secondary-fixed-dim": "#a0d663",
+                    "surface-container": "#efeeeb",
+                    "surface-dim": "#dbdad7",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#416e00",
+                    "on-tertiary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #faf9f6;
+            color: #1a1c1a;
+        }
+        h1, h2, h3, .font-serif {
+            font-family: 'Noto Serif', serif;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- TopNavBar -->
+<header class="fixed w-full top-0 z-50 bg-stone-50/80 dark:bg-stone-900/80 backdrop-blur-xl shadow-[0_32px_64px_-15px_rgba(37,26,0,0.06)]">
+<nav class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-serif italic text-amber-900 dark:text-amber-200">
+                The Modern Agrarian
+            </div>
+<div class="hidden md:flex items-center gap-8 font-sans tracking-wide">
+<a class="text-stone-600 dark:text-stone-400 hover:text-amber-700 transition-colors" href="#">About</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-amber-700 transition-colors" href="#">Products</a>
+<a class="text-amber-800 dark:text-amber-200 border-b-2 border-amber-600/30 pb-1" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-bold hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 active:scale-95">
+                Buy Now
+            </button>
+</nav>
+</header>
+<main class="pt-32 pb-20 px-6 max-w-7xl mx-auto min-h-screen">
+<!-- Hero Title Section -->
+<div class="mb-16 md:mb-24">
+<span class="text-secondary font-semibold tracking-widest label-md uppercase block mb-4">Connect With Us</span>
+<h1 class="text-5xl md:text-7xl font-serif italic text-on-surface leading-tight max-w-3xl">
+                From our harvest to your <span class="text-primary">kitchen.</span>
+</h1>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<!-- Contact Form Section (Col 7) -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-8 md:p-12 rounded-[2rem] shadow-sm relative overflow-hidden">
+<div class="absolute top-0 right-0 p-8 opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-9xl text-primary" data-icon="potted_plant">potted_plant</span>
+</div>
+<form class="space-y-8 relative z-10">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="font-sans text-sm font-semibold text-on-surface-variant ml-1">Name</label>
+<input class="w-full bg-surface-container-low border-none focus:ring-0 border-b-2 border-transparent focus:border-primary rounded-xl p-4 transition-all duration-300" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-sans text-sm font-semibold text-on-surface-variant ml-1">Email</label>
+<input class="w-full bg-surface-container-low border-none focus:ring-0 border-b-2 border-transparent focus:border-primary rounded-xl p-4 transition-all duration-300" placeholder="john@agrarian.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-sans text-sm font-semibold text-on-surface-variant ml-1">Message</label>
+<textarea class="w-full bg-surface-container-low border-none focus:ring-0 border-b-2 border-transparent focus:border-primary rounded-xl p-4 transition-all duration-300" placeholder="Tell us about your culinary journey..." rows="5"></textarea>
+</div>
+<div class="pt-4">
+<button class="group relative flex items-center justify-center w-full md:w-auto px-12 py-4 bg-primary text-on-primary rounded-full font-bold text-lg overflow-hidden transition-all duration-300 hover:shadow-xl hover:shadow-primary/20 active:scale-95" type="submit">
+<span class="relative z-10">Submit</span>
+<div class="absolute inset-0 bg-gradient-to-r from-primary to-primary-container opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</button>
+</div>
+</form>
+</div>
+<!-- Contact Info & Map Section (Col 5) -->
+<div class="lg:col-span-5 space-y-12">
+<!-- Info Cards -->
+<div class="grid grid-cols-1 gap-6">
+<div class="flex items-start gap-6 p-6 rounded-2xl bg-surface-container-low transition-transform hover:translate-x-2 duration-300">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-primary-container text-on-primary-container">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</div>
+<div>
+<p class="font-sans text-xs font-bold uppercase tracking-widest text-on-surface-variant mb-1">Email</p>
+<p class="font-serif text-xl text-primary">hello@modernagrarian.com</p>
+</div>
+</div>
+<div class="flex items-start gap-6 p-6 rounded-2xl bg-surface-container-low transition-transform hover:translate-x-2 duration-300">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-secondary-container text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</div>
+<div>
+<p class="font-sans text-xs font-bold uppercase tracking-widest text-on-surface-variant mb-1">Phone</p>
+<p class="font-serif text-xl text-secondary">+1 (555) 234-8901</p>
+</div>
+</div>
+<div class="flex items-start gap-6 p-6 rounded-2xl bg-surface-container-low transition-transform hover:translate-x-2 duration-300">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-stone-200 text-stone-700">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<div>
+<p class="font-sans text-xs font-bold uppercase tracking-widest text-on-surface-variant mb-1">Address</p>
+<p class="font-serif text-xl text-on-surface">Grain Valleys, 42 Harvest Lane, Pune, MH</p>
+</div>
+</div>
+</div>
+<!-- Subtle Map Element -->
+<div class="relative w-full h-80 rounded-[3rem] overflow-hidden group shadow-lg">
+<div class="absolute inset-0 bg-stone-900/10 z-10 pointer-events-none transition-opacity group-hover:opacity-0"></div>
+<img class="w-full h-full object-cover grayscale contrast-125 transition-transform duration-700 group-hover:scale-110" data-alt="stylized top-down artistic map of lush rural agricultural farmland with patterns of grain fields and soft earth tones" data-location="Pune" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdzm-_yyCYKSCKirydwukP0_57S4BlM2ByKYzEz6Eq4jcHHDsjgJTRov6N0zCg-AHht7XMUFb5C8pwTUbnyjsYsYZ4I4atrF-yEMDU3RrUKogBFgo8eWK_5v47t-g8-qNsKhShpYQ5VVeuJKBAL3UWvHBz9kMetrdVrT212pCkXjCfuAV-IVZuO_o2r4qXE0Yc37f9uft3VPo4VEz_piF9OrcHo5Q4vkC6DQKgMgB-of8G4HStRCcM7J8gnOFMd7gYq73pKM5ZpFo"/>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20">
+<div class="relative">
+<div class="absolute inset-0 bg-primary animate-ping rounded-full opacity-40"></div>
+<div class="w-6 h-6 bg-primary border-4 border-white rounded-full relative z-30 shadow-lg"></div>
+</div>
+</div>
+<div class="absolute bottom-6 left-6 right-6 bg-surface/90 backdrop-blur-md p-4 rounded-2xl z-20 shadow-xl flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="explore">explore</span>
+<p class="text-sm font-medium">Located in the heart of the Golden Poha Belt</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-stone-100 dark:bg-stone-950 rounded-t-[3rem] mt-20">
+<div class="w-full px-12 py-16 grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto">
+<div class="md:col-span-1 space-y-4">
+<span class="font-serif italic text-lg text-stone-800 dark:text-stone-200">The Modern Agrarian</span>
+<p class="font-sans text-sm text-stone-500 max-w-xs leading-relaxed">
+                    Celebrating the heritage of grain through artisanal craftsmanship and sustainable farming.
+                </p>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-amber-800 dark:text-amber-400 font-sans text-sm uppercase tracking-widest">Connect</h4>
+<ul class="space-y-2 font-sans text-sm text-stone-500">
+<li><a class="hover:text-amber-600 dark:hover:text-amber-300 transition-colors duration-200" href="#">Instagram</a></li>
+<li><a class="hover:text-amber-600 dark:hover:text-amber-300 transition-colors duration-200" href="#">Twitter</a></li>
+<li><a class="hover:text-amber-600 dark:hover:text-amber-300 transition-colors duration-200" href="#">Pinterest</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-amber-800 dark:text-amber-400 font-sans text-sm uppercase tracking-widest">Explore</h4>
+<ul class="space-y-2 font-sans text-sm text-stone-500">
+<li><a class="hover:text-amber-600 dark:hover:text-amber-300 transition-colors duration-200" href="#">Shipping Info</a></li>
+<li><a class="hover:text-amber-600 dark:hover:text-amber-300 transition-colors duration-200" href="#">Wholesale</a></li>
+<li><a class="hover:text-amber-600 dark:hover:text-amber-300 transition-colors duration-200" href="#">Sustainability</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-amber-800 dark:text-amber-400 font-sans text-sm uppercase tracking-widest">Legal</h4>
+<ul class="space-y-2 font-sans text-sm text-stone-500">
+<li><a class="hover:text-amber-600 dark:hover:text-amber-300 transition-colors duration-200" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-amber-600 dark:hover:text-amber-300 transition-colors duration-200" href="#">Terms of Service</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-12 pb-8 border-t border-stone-200 dark:border-stone-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-sans text-sm text-stone-500">© 2024 The Modern Agrarian. Harvested with Care.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-stone-400" data-icon="eco">eco</span>
+<span class="material-symbols-outlined text-stone-400" data-icon="temp_preferences_custom">temp_preferences_custom</span>
+<span class="material-symbols-outlined text-stone-400" data-icon="nutrition">nutrition</span>
+</div>
+</div>
+</footer>
+</body></html>

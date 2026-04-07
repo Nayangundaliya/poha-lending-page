@@ -1,0 +1,298 @@
+/* The Modern Agrarian - Design System (Editorial Organicism) */
+
+:root {
+  /* Color Palette */
+  --primary: #785a00;
+  --on-primary: #ffffff;
+  --primary-container: #fbc223;
+  --on-primary-container: #2c1e00;
+
+  --secondary: #3e6a00;
+  --on-secondary: #ffffff;
+  --secondary-container: #bbf37c;
+  --on-secondary-container: #416e00;
+
+  --tertiary: #6e5e0d;
+  --on-tertiary: #ffffff;
+  --tertiary-container: #e0ca71;
+
+  --background: #faf9f6;
+  --on-surface: #1a1c1a;
+  --on-surface-variant: #4f4632;
+
+  --surface: #faf9f6;
+  --surface-low: #f4f3f0;
+  --surface-high: #e9e8e5;
+  --surface-lowest: #ffffff;
+
+  --outline: #827660;
+  --outline-variant: rgba(212, 197, 171, 0.15);
+  
+  /* Added Premium Accents */
+  --pro-gold: #c5a044;
+  --deep-accent: #2c1e00;
+
+  /* Spacing & Borders */
+  --radius-lg: 1.5rem;
+  --radius-xl: 3rem;
+  --nav-blur: 20px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--on-surface);
+  font-family: "Plus Jakarta Sans", "Hind Vadodara", sans-serif;
+  line-height: 1.7;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+.font-serif {
+  font-family: "Noto Serif", "Noto Serif Gujarati", serif;
+}
+
+/* Glassmorphism Navigation */
+.nav-glass {
+  background: rgba(250, 249, 246, 0.82);
+  backdrop-filter: blur(var(--nav-blur));
+  -webkit-backdrop-filter: blur(var(--nav-blur));
+  border-bottom: 1px solid var(--outline-variant);
+}
+
+/* Hero & Section Layouts */
+section {
+  padding: 6rem 10%;
+  position: relative;
+}
+
+/* Organic Asymmetry Utilities */
+.asymmetric-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 2rem;
+}
+
+/* Editorial Layering */
+.layer-card {
+  background: var(--surface-lowest);
+  border-radius: var(--radius-lg);
+  padding: 3rem;
+  box-shadow: 0 40px 80px -20px rgba(37, 26, 0, 0.08);
+  transition:
+    transform 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+.layer-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 50px 100px -20px rgba(37, 26, 0, 0.12);
+}
+
+/* Hero CTA Button */
+.cta-primary {
+  background: linear-gradient(
+    135deg,
+    #785a00 0%,
+    #c49d32 50%,
+    #785a00 100%
+  );
+  background-size: 200% auto;
+  color: var(--on-primary);
+  padding: 1.25rem 2.75rem;
+  border-radius: 9999px;
+  border: none;
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(120, 90, 0, 0.25);
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  animation: shine 6s linear infinite;
+}
+
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}
+
+.cta-primary:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(120, 90, 0, 0.35);
+  filter: brightness(1.1);
+}
+
+/* Decorative Background Glows */
+.bg-glow {
+  position: absolute;
+  width: 40vw;
+  height: 40vw;
+  border-radius: 50%;
+  background: var(--primary-container);
+  filter: blur(120px);
+  opacity: 0.15;
+  z-index: -1;
+}
+
+/* Product Card Styling */
+.product-card {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--surface-low);
+  transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  border: 1px solid transparent;
+}
+
+.product-image-container {
+  aspect-ratio: 4/5;
+  overflow: hidden;
+  position: relative;
+}
+
+.product-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.product-card:hover .product-image-container img {
+  transform: scale(1.1) rotate(2deg);
+}
+
+.product-card:hover {
+  background: var(--surface-lowest);
+  box-shadow: 0 60px 100px -20px rgba(37, 26, 0, 0.15);
+  border-color: var(--outline-variant);
+}
+
+/* Scroll Reveal Animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-left.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Contact Section Specifics */
+.contact-input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--outline);
+  padding: 1.5rem 0.5rem;
+  width: 100%;
+  font-size: 1.1rem;
+  transition: all 0.4s ease;
+  color: var(--on-surface);
+}
+
+.contact-input:focus {
+  outline: none;
+  border-bottom: 2px solid var(--primary);
+  background: rgba(120, 90, 0, 0.03);
+}
+
+.contact-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--primary);
+  margin-bottom: -0.5rem;
+}
+
+/* Overlap Effect */
+.overlap-img {
+  margin-top: -4rem;
+  position: relative;
+  z-index: 10;
+}
+
+/* Typography Scales */
+.display-lg {
+  font-size: clamp(3.5rem, 8vw, 5.5rem);
+  line-height: 1.1;
+  font-weight: 800;
+}
+
+.headline-md {
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.2;
+}
+
+.text-editorial {
+  color: var(--on-surface-variant);
+  font-size: 1.125rem;
+  font-weight: 300;
+}
+
+.serif-italic {
+  font-style: italic;
+}
+
+/* Micronimations */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Accessibility & Utils */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 4rem 5%;
+  }
+}
